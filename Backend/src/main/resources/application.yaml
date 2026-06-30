@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Employee-Server
+
+  datasource:
+    url: jdbc:mysql://database-1.c3weaeacsfqq.ap-southeast-2.rds.amazonaws.com/employeedb
+    username: admin
+    password: Shiva2004
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8082
